@@ -1,0 +1,7 @@
+id = "increment-selection"
+name = "Increment Selection"
+version = "0.0.1"
+schema_version = 1
+authors = ["Daniel Cain <blindoracle3@gmail.com>"]
+description = "Equivalent of the VSCode Increment Selection extension https://marketplace.visualstudio.com/items?itemName=albymor.increment-selection"
+repository = "https://github.com/your-name/my-zed-extension"
